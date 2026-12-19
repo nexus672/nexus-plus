@@ -1,0 +1,72 @@
+:root {
+  /* Scale unit: 1 design px */
+  --u: min(calc(100vw / 1440), calc(100svh / 800));
+
+  /* Colors (neutral defaults for tokens overridden by CONTENT.vars) */
+  --night: #060814;
+  --white: #ffffff;
+  --ink: #161616;
+  --graphite: #3b3b3b;
+  --sky: #88a4cc;
+  --blue: #5c84c4;
+  --blue-deep: #2a4d8f;
+  --blue-pale: #c4d7f2;
+  --card-top: #f6f6f6;
+  --card-bottom: #eaeaea;
+  --muted: #898989;
+  --rule: #888888;
+  --glass: rgba(102, 102, 102, 0.3);
+  --glass-button: rgba(255, 255, 255, 0.15);
+  --shade: rgba(0, 0, 0, 0.15);
+  --fog-tint: rgba(217, 217, 217, 0.15);
+  --glow-core: rgba(255, 240, 220, 0.95);
+  --glow-edge: rgba(200, 210, 230, 0.45);
+
+  /* Fonts */
+  --sans: "Geist", system-ui, -apple-system, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+
+  /* Type sizes */
+  --fs-display: calc(115 * var(--u));
+  --fs-display-serif: calc(140 * var(--u));
+  --fs-body: calc(15.3 * var(--u));
+  --lh-body: calc(18.4 * var(--u));
+  --fs-discover: calc(17.2 * var(--u));
+  --fs-counter: calc(26 * var(--u));
+  --fs-stat-value: calc(75 * var(--u));
+  --fs-stat-text: calc(19.2 * var(--u));
+  --lh-stat-text: calc(23 * var(--u));
+  --fs-lens-index: calc(13.4 * var(--u));
+  --fs-lens-item: calc(16.8 * var(--u));
+  --fs-lens-score: calc(36.7 * var(--u));
+  --fs-lens-label: calc(10.7 * var(--u));
+  --fs-lens-metric: calc(13.8 * var(--u));
+  --fs-brand: calc(29 * var(--u));
+  --lh-brand: calc(26 * var(--u));
+
+  /* Tracking */
+  --ls-display: -0.04em;
+  --ls-display-serif: -0.02em;
+  --ls-body: -0.03em;
+  --ls-discover: -0.04em;
+  --ls-counter: -0.03em;
+  --ls-stat-value: -0.02em;
+  --ls-stat-text: -0.03em;
+  --ls-lens-score: -0.04em;
+  --ls-brand: -0.05em;
+
+  /* Layout & shape */
+  --edge: calc(28 * var(--u));
+  --col: calc(331 * var(--u));
+  --radius-pill: 100px;
+  --radius-card: calc(28 * var(--u));
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --u: min(calc(100vw / 415), calc(100svh / 760));
+    --edge: calc(20 * var(--u));
+    --fs-display: calc(48 * var(--u));
+    --fs-display-serif: calc(58.5 * var(--u));
+  }
+}

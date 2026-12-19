@@ -1,0 +1,6 @@
+# Para mantener esta demo privada y evitar indexación en buscadores,
+# cambia "Allow: /" por "Disallow: /" y elimina o comenta la línea Sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://plus-nexus.pages.dev/sitemap.xml

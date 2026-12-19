@@ -1,0 +1,124 @@
+.clarity {
+  position: relative;
+  z-index: 1;
+  height: max(100svh, calc(900 * var(--u)));
+  color: var(--graphite);
+}
+
+.headline {
+  position: absolute;
+  left: var(--edge);
+  top: calc(172.55 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(32.35 * var(--u));
+  white-space: nowrap;
+  font-weight: 400;
+  color: var(--graphite);
+}
+
+.line {
+  display: block;
+  font-family: var(--sans);
+  font-size: var(--fs-display);
+  font-weight: 400;
+  letter-spacing: var(--ls-display);
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .line {
+    margin: -0.15em 0 -0.14em;
+  }
+}
+
+.accent {
+  color: var(--sky);
+}
+
+.serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: var(--fs-display-serif);
+  font-weight: 400;
+  letter-spacing: var(--ls-display-serif);
+  line-height: 0;
+}
+
+.text {
+  position: absolute;
+  right: var(--edge);
+  top: calc(189 * var(--u));
+  width: var(--col);
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  letter-spacing: var(--ls-body);
+  line-height: var(--lh-body);
+  color: var(--graphite);
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .text {
+    margin-block: calc(var(--fs-body) * 0.355 - var(--lh-body) / 2);
+  }
+}
+
+.cards {
+  position: absolute;
+  left: var(--edge);
+  right: var(--edge);
+  bottom: calc(43 * var(--u));
+  display: flex;
+  justify-content: space-between;
+}
+
+.cardWrap {
+  flex: 0 1 calc(448 * var(--u));
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .clarity {
+    height: auto;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: calc(110 * var(--u)) var(--edge) var(--edge);
+  }
+
+  .headline {
+    position: relative;
+    left: auto;
+    top: auto;
+    gap: calc(13.5 * var(--u));
+  }
+
+  .text {
+    position: relative;
+    right: auto;
+    top: auto;
+    width: 100%;
+    margin-top: calc(28 * var(--u));
+  }
+
+  .cards {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    flex-direction: column;
+    gap: calc(20 * var(--u));
+    margin-top: calc(40 * var(--u));
+    container-type: inline-size;
+  }
+
+  .cardWrap {
+    flex: none;
+    width: 100%;
+  }
+}

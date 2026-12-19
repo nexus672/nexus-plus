@@ -1,0 +1,81 @@
+.card {
+  --cu: var(--u);
+  position: relative;
+  width: 100%;
+  height: calc(403 * var(--cu));
+  color: var(--graphite);
+}
+
+.accent {
+  color: var(--white);
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.value {
+  position: absolute;
+  left: calc(28 * var(--cu));
+  top: calc(34 * var(--cu));
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: calc(75 * var(--cu));
+  font-weight: 400;
+  letter-spacing: var(--ls-stat-value);
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .value {
+    margin: -0.12em 0 -0.16em;
+  }
+}
+
+.text {
+  position: absolute;
+  left: calc(28 * var(--cu));
+  top: calc(183 * var(--cu));
+  width: calc(392 * var(--cu));
+  font-family: var(--sans);
+  font-size: calc(19.2 * var(--cu));
+  font-weight: 400;
+  letter-spacing: var(--ls-stat-text);
+  line-height: calc(23 * var(--cu));
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .text {
+    margin-block: calc(19.2 * var(--cu) * 0.355 - 23 * var(--cu) / 2);
+  }
+}
+
+.index {
+  position: absolute;
+  right: calc(28 * var(--cu));
+  bottom: calc(28 * var(--cu));
+  font-family: var(--sans);
+  font-size: calc(19.2 * var(--cu));
+  font-weight: 400;
+  letter-spacing: var(--ls-stat-text);
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .index {
+    margin: -0.15em 0 -0.14em;
+  }
+}
+
+@media (max-width: 1023px) {
+  .card {
+    --cu: calc(100cqw / 448);
+  }
+}

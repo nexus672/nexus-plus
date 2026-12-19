@@ -1,0 +1,79 @@
+.frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #141926;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fallback {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: calc(16 * var(--u));
+  overflow: hidden;
+}
+
+.tone0 {
+  background:
+    radial-gradient(ellipse 75% 65% at 78% 18%, rgba(255, 224, 190, 0.52) 0%, rgba(238, 160, 98, 0.22) 38%, transparent 72%),
+    linear-gradient(155deg, #1b2234 0%, #0b0f1c 60%, #241b16 100%);
+}
+
+.tone1 {
+  background:
+    radial-gradient(ellipse 70% 60% at 22% 24%, rgba(255, 210, 168, 0.45) 0%, rgba(238, 160, 98, 0.18) 40%, transparent 74%),
+    linear-gradient(155deg, #2a2420 0%, #161414 58%, #342922 100%);
+}
+
+.tone2 {
+  background:
+    radial-gradient(ellipse 72% 62% at 72% 26%, rgba(255, 224, 190, 0.36) 0%, rgba(164, 180, 204, 0.2) 42%, transparent 74%),
+    linear-gradient(155deg, #1e2636 0%, #121722 60%, #2b2723 100%);
+}
+
+.tone3 {
+  background:
+    radial-gradient(ellipse 68% 60% at 32% 72%, rgba(238, 160, 98, 0.36) 0%, rgba(244, 150, 120, 0.14) 44%, transparent 75%),
+    linear-gradient(155deg, #322c26 0%, #1c1916 58%, #40362d 100%);
+}
+
+.gridOverlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: calc(48 * var(--u)) calc(48 * var(--u));
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), transparent 90%);
+}
+
+.fileHint {
+  position: relative;
+  align-self: flex-start;
+  padding: calc(4 * var(--u)) calc(10 * var(--u));
+  border-radius: var(--radius-pill);
+  background: rgba(6, 8, 20, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--sans);
+  font-size: calc(11 * var(--u));
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.68);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

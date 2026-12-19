@@ -1,0 +1,304 @@
+.page {
+  position: relative;
+  z-index: 1;
+  min-height: 100svh;
+  background: var(--white);
+  color: var(--graphite);
+}
+
+.container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: clamp(130px, 14vh, 170px) clamp(20px, 3vw, 40px) 100px;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(72px, 9vh, 110px);
+  box-sizing: border-box;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: end;
+  gap: 48px;
+}
+
+.headline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 400;
+  color: var(--graphite);
+}
+
+.line {
+  display: block;
+  font-family: var(--sans);
+  font-size: clamp(42px, 5.2vw, 80px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+
+.accent {
+  color: var(--sky);
+}
+
+.serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(50px, 6.2vw, 96px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0;
+}
+
+.lead {
+  font-family: var(--sans);
+  font-size: clamp(15px, 1.15vw, 17px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.55;
+  color: var(--graphite);
+  max-width: 440px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  position: relative;
+  min-height: 360px;
+  height: auto;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  color: var(--graphite);
+}
+
+.cardAccent {
+  color: var(--white);
+}
+
+.cardBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+.cardBody {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100%;
+  min-height: 360px;
+  padding: 36px 40px 44px 36px;
+  box-sizing: border-box;
+}
+
+.cardTop {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cardIndex {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.cardAccent .cardIndex {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.cardTitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.cardText {
+  font-family: var(--sans);
+  font-size: clamp(14.5px, 1.1vw, 16px);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.55;
+  color: inherit;
+}
+
+.maquetteSection {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.maquetteHeader {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: end;
+  gap: 40px;
+}
+
+.maquetteHeading {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 400;
+  color: var(--graphite);
+}
+
+.maquetteLine {
+  display: block;
+  font-family: var(--sans);
+  font-size: clamp(36px, 4.4vw, 68px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.03;
+}
+
+.maquetteSerif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(42px, 5.2vw, 80px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0;
+}
+
+.maquetteText {
+  font-family: var(--sans);
+  font-size: clamp(14.5px, 1.1vw, 16.5px);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.55;
+  color: var(--graphite);
+  max-width: 440px;
+}
+
+.maquetteFallback {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 360px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, var(--card-top) 0%, var(--card-bottom) 100%);
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sans);
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.ctaBlock {
+  padding-top: 44px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.ctaCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+
+.ctaHeading {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(30px, 3vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  color: var(--graphite);
+}
+
+.ctaText {
+  font-family: var(--sans);
+  font-size: clamp(14.5px, 1.1vw, 16px);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 28px;
+  border-radius: var(--radius-pill);
+  background: var(--sky);
+  color: var(--white);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ctaBtn:hover {
+  transform: scale(1.03);
+  filter: brightness(1.05);
+}
+
+@media (max-width: 1023px) {
+  .header,
+  .maquetteHeader {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 24px;
+  }
+
+  .lead,
+  .maquetteText {
+    max-width: none;
+  }
+
+  .ctaBlock {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 32px;
+  }
+}
+
+@media (max-width: 959px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .cardBody {
+    min-height: 300px;
+  }
+
+  .maquetteFallback {
+    aspect-ratio: 4 / 3;
+    min-height: 260px;
+  }
+}

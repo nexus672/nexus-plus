@@ -1,0 +1,319 @@
+.page {
+  position: relative;
+  z-index: 1;
+  min-height: 100svh;
+  background: var(--white);
+  color: var(--graphite);
+  padding: clamp(130px, 14vh, 170px) var(--edge) 96px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: calc(40 * var(--u));
+}
+
+.headline {
+  display: flex;
+  flex-direction: column;
+  gap: calc(32.35 * var(--u));
+  white-space: nowrap;
+  font-weight: 400;
+  color: var(--graphite);
+}
+
+.line {
+  display: block;
+  font-family: var(--sans);
+  font-size: var(--fs-display);
+  font-weight: 400;
+  letter-spacing: var(--ls-display);
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .line {
+    margin: -0.15em 0 -0.14em;
+  }
+}
+
+.accent {
+  color: var(--sky);
+}
+
+.serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: var(--fs-display-serif);
+  font-weight: 400;
+  letter-spacing: var(--ls-display-serif);
+  line-height: 0;
+}
+
+.lead {
+  width: var(--col);
+  flex-shrink: 0;
+  margin-top: calc(16.45 * var(--u));
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  letter-spacing: var(--ls-body);
+  line-height: var(--lh-body);
+  color: var(--graphite);
+  text-box: trim-both cap alphabetic;
+}
+
+@supports not (text-box: trim-both cap alphabetic) {
+  .lead {
+    margin-block: calc(var(--fs-body) * 0.355 - var(--lh-body) / 2);
+  }
+}
+
+.grid {
+  margin-top: calc(88 * var(--u));
+  display: grid;
+  grid-template-columns: minmax(0, calc(460 * var(--u))) minmax(0, 1fr);
+  gap: calc(40 * var(--u));
+  align-items: start;
+}
+
+.studioCard {
+  padding: calc(36 * var(--u));
+  border-radius: var(--radius-card);
+  background: linear-gradient(180deg, var(--card-top) 0%, var(--card-bottom) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: calc(28 * var(--u));
+}
+
+.studioTitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: calc(44 * var(--u));
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--graphite);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: calc(20 * var(--u));
+  border-top: 1px solid var(--rule);
+  padding-top: calc(24 * var(--u));
+}
+
+.detailRow {
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+}
+
+.detailLabel {
+  font-family: var(--sans);
+  font-size: calc(13.4 * var(--u));
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.detailValue {
+  font-family: var(--sans);
+  font-size: calc(19.2 * var(--u));
+  font-weight: 400;
+  letter-spacing: var(--ls-stat-text);
+  line-height: 1.3;
+  color: var(--graphite);
+}
+
+.emailLink {
+  color: var(--graphite);
+  transition: color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.emailLink:hover {
+  color: var(--sky);
+}
+
+.studioNote {
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  letter-spacing: var(--ls-body);
+  line-height: var(--lh-body);
+  color: var(--muted);
+}
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: calc(20 * var(--u));
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(20 * var(--u));
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: calc(8 * var(--u));
+}
+
+.label {
+  font-family: var(--sans);
+  font-size: calc(13.8 * var(--u));
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--graphite);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: calc(20 * var(--u));
+  padding: calc(15 * var(--u)) calc(18 * var(--u));
+  background: var(--white);
+  color: var(--graphite);
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  letter-spacing: var(--ls-body);
+  line-height: 1.35;
+  outline: none;
+  transition: border-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--muted);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--sky);
+}
+
+.textarea {
+  min-height: calc(160 * var(--u));
+  resize: vertical;
+}
+
+.actions {
+  margin-top: calc(8 * var(--u));
+}
+
+.submitBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(47 * var(--u));
+  padding: 0 calc(26 * var(--u));
+  border-radius: var(--radius-pill);
+  background: var(--sky);
+  color: var(--white);
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  letter-spacing: var(--ls-body);
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.submitBtn:hover {
+  transform: scale(1.03);
+  filter: brightness(1.05);
+}
+
+.confirmation {
+  padding: calc(36 * var(--u));
+  border: 1px solid var(--rule);
+  border-radius: calc(20 * var(--u));
+  background: var(--card-top);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(16 * var(--u));
+}
+
+.confirmTitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: calc(42 * var(--u));
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--graphite);
+}
+
+.confirmText {
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  letter-spacing: var(--ls-body);
+  line-height: var(--lh-body);
+  color: var(--graphite);
+  max-width: calc(540 * var(--u));
+}
+
+@media (max-width: 1023px) {
+  .page {
+    padding: clamp(130px, 14vh, 170px) var(--edge) 72px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: calc(28 * var(--u));
+  }
+
+  .headline {
+    gap: calc(13.5 * var(--u));
+  }
+
+  .lead {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .grid {
+    margin-top: calc(44 * var(--u));
+    grid-template-columns: 1fr;
+    gap: calc(32 * var(--u));
+  }
+
+  .studioCard {
+    padding: calc(24 * var(--u));
+  }
+
+  .fieldRow {
+    grid-template-columns: 1fr;
+  }
+
+  .confirmation {
+    padding: calc(24 * var(--u));
+  }
+}
